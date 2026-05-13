@@ -1,5 +1,9 @@
 # CivSim
 
+## Disclaimer
+This project was a fun way for me to learn how to use Claude Code and build up skills using AI. I setup a multi-agent spec-implementing  pipeline I built from the base concept of a Ralph Loop, with spec validation, adversarial code-review, and Human in the Loop (HITL) flags. 
+
+## What it is
 An emergent civilization simulator where two people are dropped into a procedural world with nothing. They gather resources, discover technology, reproduce, form communities, and build toward civilization across generations. There are no scripted tech trees, no predetermined outcomes — each run is unique.
 
 The simulation answers one question: **if people started from absolute zero, what would happen?**
